@@ -1,0 +1,7 @@
+Información del sistema:
+- uname -a: muestra el kernel, la versión del sistema operativo, el nombre del equipo y detalles de compilación.
+- whoami: muestra el nombre del usuario actual con el que se está ejecutando la sesión.
+
+Por qué es útil:
+- Permite identificar el entorno en el que opera un servidor.
+- Ayuda a diagnosticar problemas, verificar permisos y asegurar una administración correcta del sistema.
